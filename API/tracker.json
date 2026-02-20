@@ -1,0 +1,126 @@
+{
+    "57+573112338667": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573214632052": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573112138760": {
+        "type": "checkPhone",
+        "status": "success"
+    },
+    "57+573224445464": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573208305848": {
+        "type": "password",
+        "status": "failed"
+    },
+    "57+573229193384": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573124203505": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573138781948": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573213032833": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573227075749": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573015650576": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573183619726": {
+        "type": "checkPhone",
+        "status": "success"
+    },
+    "57+573215556212": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "573152439073": {
+        "type": "checkPhone",
+        "status": "success"
+    },
+    "57+573155897637": {
+        "type": "password",
+        "status": "waiting"
+    },
+    "57+573176173646": {
+        "type": "checkPhone",
+        "status": "success"
+    },
+    "57+573175107995": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573028618734": {
+        "type": "checkPhone",
+        "status": "success"
+    },
+    "57+573223905365": {
+        "type": "checkPhone",
+        "status": "success"
+    },
+    "57+573205064190": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573043885277": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573148937003": {
+        "type": "checkPhone",
+        "status": "success"
+    },
+    "57+573203993038": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573219973419": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573112421584": {
+        "type": "OTP",
+        "status": "success",
+        "detail": "success"
+    },
+    "57+573143558048": {
+        "type": "checkPhone",
+        "status": "success"
+    },
+    "57+57320369090": {
+        "type": "checkPhone",
+        "status": "waiting"
+    }
+}
